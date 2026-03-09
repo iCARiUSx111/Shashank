@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEMC Treasure Hunt - Clue #1</title>
+    <style>
+        :root {
+            --brand-dark: #121212;
+            --brand-main: #FFD700; 
+            --brand-blue: #228B22; 
+            --brand-magenta: #C71585; 
+            --brand-text: #ffffff;
+            --box-bg: rgba(25, 25, 25, 0.8);
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--brand-dark);
+            color: var(--brand-text);
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        /* --- Header --- */
+        .cemc-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 60px;
+            background: rgba(18, 18, 18, 0.95);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            border-bottom: 2px solid var(--brand-magenta);
+            box-shadow: 0 4px 15px rgba(199, 21, 133, 0.2);
+        }
+
+        .cemc-acronym {
+            font-weight: 800;
+            font-size: 1.6rem;
+            color: var(--brand-main);
+            letter-spacing: 2px;
+        }
+
+        /* --- Meme Section --- */
+        .meme-container {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-top: 60px;
+            position: relative;
+            background: radial-gradient(circle at center, rgba(199, 21, 133, 0.15) 0%, rgba(18, 18, 18, 1) 70%);
+        }
+
+        .meme-image {
+            max-width: 85%;
+            max-height: 70vh;
+            border-radius: 12px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.9);
+            border: 3px solid var(--brand-magenta);
+        }
+
+        .scroll-hint {
+            position: absolute;
+            bottom: 40px;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--brand-magenta);
+            animation: bounce 2s infinite;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-10px);}
+            60% {transform: translateY(-5px);}
+        }
+
+        /* --- Riddle Section --- */
+        .text-section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 80px 20px;
+            background: radial-gradient(circle at center, rgba(255, 215, 0, 0.05) 0%, rgba(18, 18, 18, 1) 70%);
+        }
+
+        .club-logo {
+            max-width: 180px;
+            margin-bottom: 30px;
+            filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.3));
+        }
+
+        .text-card {
+            background: var(--box-bg);
+            backdrop-filter: blur(10px);
+            padding: 45px 30px;
+            border-radius: 20px;
+            max-width: 650px;
+            width: 90%;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.8);
+            border-left: 5px solid var(--brand-magenta);
+            text-align: left;
+        }
+
+        .clue-tag {
+            display: inline-block;
+            background: var(--brand-main);
+            color: #000;
+            padding: 5px 15px;
+            border-radius: 4px;
+            font-weight: 800;
+            font-size: 0.8rem;
+            margin-bottom: 25px;
+        }
+
+        .riddle-text {
+            line-height: 1.8;
+            font-size: 1.2rem;
+            color: #e0e0e0;
+            white-space: pre-line;
+        }
+
+        .highlight-magenta {
+            color: var(--brand-magenta);
+            font-weight: 700;
+        }
+
+        .highlight-gold {
+            color: var(--brand-main);
+            font-weight: 700;
+        }
+
+        .action-footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-style: italic;
+            color: #888;
+            font-size: 0.95rem;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="cemc-header">
+        <div class="cemc-acronym">CEMC</div>
+    </div>
+
+    <div class="meme-container">
+        <img src="https://i.postimg.cc/g2yznXvp/Shashank.jpg" alt="Meme" class="meme-image">
+        <div class="scroll-hint">↓ Before the deadline! ↓</div>
+    </div>
+
+    <div class="text-section">
+        <img src="https://i.postimg.cc/fTYYLyFW/CEMC_final.png" alt="CEMC Logo" class="club-logo">
+
+        <div class="text-card">
+            <span class="clue-tag">#CLUE_01</span>
+            
+            <p class="riddle-text">
+                Campus mein ek <span class="highlight-magenta">life-saving corner</span> hai, jahan assignments ki last-minute tayari hoti hai…
+
+                Reports ho, documents ho, ya last-minute submissions…kai projects ki kahani wahi se shuru hoti hai.
+
+                Ab waqt hai us jagah ko visit karne ka…shayad iss baar jo <span class="highlight-gold">sheet</span> milegi, woh kisi assignment se zyada interesting ho.
+            </p>
+            
+            <div class="action-footer">
+                Quick! Run before the shop closes. 🖨️
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
